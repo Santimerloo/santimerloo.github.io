@@ -1,0 +1,66 @@
+{
+  "personal": {
+    "name": "Santiago",
+    "surname": "Merlo",
+    "role": "Diseño · Tecnología · Datos",
+    "bio": "Diseñador UX/UI con base técnica en JavaScript y formación en inteligencia de negocios digitales. Trabajo en equipo, propongo mejoras, las debato y las ejecuto. Me interesa el cruce entre diseño, análisis y estrategia.",
+    "available": true
+  },
+  "education": [
+    {
+      "title": "Diseño UX/UI avanzado",
+      "detail": "Investigación de usuarios · sistemas de diseño · prototipado",
+      "status": "done",
+      "statusLabel": "Completado"
+    },
+    {
+      "title": "JavaScript completo",
+      "detail": "ES6+ · DOM · APIs REST · asincronía",
+      "status": "done",
+      "statusLabel": "Completado"
+    },
+    {
+      "title": "Lic. en Inteligencia de Negocios Digitales",
+      "detail": "Análisis de datos · estrategia digital · decisiones basadas en evidencia",
+      "status": "active",
+      "statusLabel": "En curso"
+    }
+  ],
+  "skills": [
+    { "name": "Figma",             "area": "design" },
+    { "name": "Design systems",    "area": "design" },
+    { "name": "User research",     "area": "design" },
+    { "name": "Wireframing",       "area": "design" },
+    { "name": "JavaScript",        "area": "code"   },
+    { "name": "HTML / CSS",        "area": "code"   },
+    { "name": "APIs REST",         "area": "code"   },
+    { "name": "Análisis de datos", "area": "data"   },
+    { "name": "Estrategia digital","area": "data"   },
+    { "name": "Trabajo en equipo", "area": "soft"   }
+  ],
+  "projects": [
+    {
+      "title": "Proyecto UX/UI",
+      "description": "Rediseño de interfaz · investigación y prototipado de alta fidelidad",
+      "tags": ["Figma", "UX/UI"],
+      "github": null
+    },
+    {
+      "title": "Web app con JavaScript",
+      "description": "Aplicación dinámica · consumo de API externa · DOM manipulation",
+      "tags": ["JavaScript", "HTML/CSS"],
+      "github": null
+    },
+    {
+      "title": "Análisis de datos",
+      "description": "Dashboard e insights para toma de decisiones de negocio",
+      "tags": ["Datos", "Estrategia"],
+      "github": null
+    }
+  ],
+  "contact": {
+    "email": "merloosantiago@gmail.com",
+    "linkedin": null,
+    "github": null
+  }
+}
